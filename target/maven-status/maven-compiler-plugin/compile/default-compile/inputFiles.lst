@@ -1,0 +1,6 @@
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/controller/EmployeeController.java
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/SpringbootThymeleafCrudWebAppApplication.java
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/repository/EmployeeRepository.java
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/service/EmployeeServiceImpl.java
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/model/Employee.java
+/home/userland/patterns/spring/springboot-thymeleaf-crud-pagination-sorting-webapp/src/main/java/net/javaguides/springboot/service/EmployeeService.java
